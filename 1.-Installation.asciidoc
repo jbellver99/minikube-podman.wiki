@@ -1,5 +1,8 @@
 :doctype: book
 
+NOTE: The development of this solution has moved to https://github.com/devonfw-forge/podman-minikube[devonfw-forge/podman-minikube]. +
+This repository will remain available some time to avoid broken links.
+
 *IMPORTANT: Before starting the installation, be sure you don't have Docker Desktop installed.*
 
 == 1.1 Setup environment
