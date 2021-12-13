@@ -1,3 +1,6 @@
+NOTE: The development of this solution has moved to https://github.com/devonfw-forge/podman-minikube[devonfw-forge/podman-minikube]. +
+This repository will remain available some time to avoid broken links.
+
 == 3.1 Installation issues
 
 === Not enough memory in the system to start the Minikube
