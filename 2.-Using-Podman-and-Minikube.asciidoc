@@ -18,7 +18,7 @@ CAUTION: If you `minikube stop` and then `minikube start`, the IP of the VM will
 
 CAUTION: Sometimes, if you `minikube stop` with some containers still running, when you `minikube start`, you may get errors saying that the name of the container is already in use, but that container name will not exist if you try to delete it. Avoid stopping without first removing containers.
 
-* `minikube pause` Leaves Kubernetes in pause, but the VM will continue running. If you just need Podman, we advice you to use this command to improve performance.
+* `minikube pause` Leaves Kubernetes in pause, but the VM will continue running. If you just need Podman, we advice you to use this command to improve performance. (After test, around 60 MB of memory are saved)
 * `minikube delete` Deletes the existing cluster
 
 You can check `minikube --help` for more information on commands.
