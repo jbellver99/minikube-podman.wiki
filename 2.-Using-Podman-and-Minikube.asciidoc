@@ -74,7 +74,7 @@ _"Pods are a way of grouping containers together inside their own namespace, net
 
 For more information about pods: https://developers.redhat.com/blog/2019/01/15/podman-managing-containers-pods
 
-Using podman-compose is as simple as running `podman-compose [optionals flags] up` (to create your pod and its containers) on the directory where your `docker-compose.yml` file is, probably using `-m` flag (described below).
+Using podman-compose is as simple as running `podman-compose [optionals flags] up` on the directory where your `docker-compose.yml` file is, probably using `-m` flag (described below).
 
 === Flags
 
